@@ -1,0 +1,1 @@
+this lets you open Roblox with a VBScript if you don't want to search it all the time just to realize its hidden somewhere in your locker
